@@ -8,7 +8,7 @@
 
   /* ── CONFIG ────────────────────────────────────────────── */
   const TOTAL_FRAMES  = 240;
-  const FRAME_DIR     = 'assets/buatkan_video_sepatu_tersebut_frames/';
+  const FRAME_DIR     = 'assets/';
   const FRAME_PREFIX  = 'frame_';
   const FRAME_PAD     = 3; // zero-padded digits
   const PRELOAD_AHEAD = 6; // how many frames ahead to keep in memory
