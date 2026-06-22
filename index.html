@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIRO — Born to Move</title>
+  <meta name="description" content="AIRO Sneakers — engineered for those who refuse to slow down. Discover the future of footwear with our scroll-driven 3D showcase." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── NAV ─────────────────────────────────────────────── -->
+  <nav id="nav" class="nav">
+    <a href="#" class="nav-logo">AIRO</a>
+    <ul class="nav-links">
+      <li><a href="#story">Story</a></li>
+      <li><a href="#craft">Craft</a></li>
+      <li><a href="#specs">Specs</a></li>
+    </ul>
+    <a href="#buy" class="nav-cta" id="nav-cta-btn">Get Yours</a>
+  </nav>
+
+
+  <!-- ── HERO / SCROLL CANVAS SECTION ───────────────────── -->
+  <section class="canvas-section" id="canvas-section">
+    <div class="canvas-sticky">
+      <canvas id="shoe-canvas"></canvas>
+      <div class="canvas-overlays">
+
+        <!-- Scroll hint -->
+        <div class="canvas-scroll-hint" id="scroll-hint">
+          <span>Scroll to explore</span>
+          <div class="scroll-line"></div>
+        </div>
+
+        <!-- Label 1 -->
+        <div class="canvas-label label-left" id="label-craft" style="opacity:0">
+          <div class="label-line"></div>
+          <div class="label-content">
+            <div class="label-tag">01 / Silhouette</div>
+            <h3>Sculpted for<br/>the Fearless</h3>
+            <p>High-top cut with a strap closure. Commanding presence without sacrificing comfort.</p>
+          </div>
+        </div>
+
+        <!-- Label 2 -->
+        <div class="canvas-label label-right" id="label-sole" style="opacity:0">
+          <div class="label-content">
+            <div class="label-tag">02 / Construction</div>
+            <h3>Layers of<br/>Brilliance</h3>
+            <p>Every sole layer is precision-engineered — impact foam, arch support, and a grippy outsole.</p>
+          </div>
+          <div class="label-line"></div>
+        </div>
+
+        <!-- Label 3 -->
+        <div class="canvas-label label-center" id="label-material" style="opacity:0">
+          <div class="label-content">
+            <div class="label-tag">03 / Materials</div>
+            <h3>Leather That<br/>Lasts</h3>
+            <p>Full-grain leather upper meets breathable perforated panels for all-day wear.</p>
+          </div>
+        </div>
+
+        <!-- Progress bar -->
+        <div class="canvas-progress" id="canvas-progress">
+          <div class="progress-bar" id="progress-bar"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── STORY SECTION ───────────────────────────────────── -->
+  <section class="story-section" id="story">
+    <div class="story-inner">
+      <div class="story-text reveal-block">
+        <div class="section-tag">Our Story</div>
+        <h2 class="story-headline">
+          Designed at the<br />
+          <em>intersection</em> of art<br />
+          and athletics.
+        </h2>
+      </div>
+      <div class="story-grid reveal-block">
+        <div class="story-card" id="story-card-1">
+          <div class="story-card-icon">⚡</div>
+          <h4>Speed by Design</h4>
+          <p>Every curve is aerodynamic intention, not ornament. The silhouette moves air like it moves you — forward.</p>
+        </div>
+        <div class="story-card" id="story-card-2">
+          <div class="story-card-icon">🎨</div>
+          <h4>Color as Statement</h4>
+          <p>Bold contrast blue and coral — not a choice, a declaration. Wear your energy on your feet.</p>
+        </div>
+        <div class="story-card" id="story-card-3">
+          <div class="story-card-icon">🔩</div>
+          <h4>Built to Last</h4>
+          <p>Triple-stitched seams, vulcanized rubber, and recessed lacing. Durability is our love language.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CRAFT / SPECS SECTION ───────────────────────────── -->
+  <section class="specs-section" id="specs">
+    <div class="specs-inner">
+      <div class="specs-header reveal-block">
+        <div class="section-tag">The Craft</div>
+        <h2>Everything. Considered.</h2>
+      </div>
+      <div class="specs-list">
+        <div class="spec-item reveal-block" id="spec-1">
+          <div class="spec-num">01</div>
+          <div class="spec-body">
+            <h4>Full-Grain Leather Upper</h4>
+            <p>Sourced from premium tanneries. Develops character over time. Breathes with you.</p>
+          </div>
+          <div class="spec-bar"><div class="spec-fill" style="--w:92%"></div></div>
+        </div>
+        <div class="spec-item reveal-block" id="spec-2">
+          <div class="spec-num">02</div>
+          <div class="spec-body">
+            <h4>Dual-Density Midsole</h4>
+            <p>Soft top layer absorbs impact. Firm base returns energy. Your stride, amplified.</p>
+          </div>
+          <div class="spec-bar"><div class="spec-fill" style="--w:88%"></div></div>
+        </div>
+        <div class="spec-item reveal-block" id="spec-3">
+          <div class="spec-num">03</div>
+          <div class="spec-body">
+            <h4>Carbon-Infused Outsole</h4>
+            <p>Lightweight grip that outlasts the road. 40% lighter than traditional rubber compounds.</p>
+          </div>
+          <div class="spec-bar"><div class="spec-fill" style="--w:95%"></div></div>
+        </div>
+        <div class="spec-item reveal-block" id="spec-4">
+          <div class="spec-num">04</div>
+          <div class="spec-body">
+            <h4>Adjustable Strap System</h4>
+            <p>Velcro and lace hybrid — secure ankle lockdown meets effortless on and off.</p>
+          </div>
+          <div class="spec-bar"><div class="spec-fill" style="--w:85%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── MARQUEE ─────────────────────────────────────────── -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span>BORN TO MOVE</span><span>·</span>
+      <span>PREMIUM CRAFT</span><span>·</span>
+      <span>SS26 DROP</span><span>·</span>
+      <span>AIRO ORIGINALS</span><span>·</span>
+      <span>BORN TO MOVE</span><span>·</span>
+      <span>PREMIUM CRAFT</span><span>·</span>
+      <span>SS26 DROP</span><span>·</span>
+      <span>AIRO ORIGINALS</span><span>·</span>
+      <span>BORN TO MOVE</span><span>·</span>
+      <span>PREMIUM CRAFT</span><span>·</span>
+      <span>SS26 DROP</span><span>·</span>
+      <span>AIRO ORIGINALS</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ── BUY / CTA SECTION ───────────────────────────────── -->
+  <section class="buy-section" id="buy">
+    <div class="buy-inner">
+      <div class="buy-content reveal-block">
+        <div class="section-tag">Limited Edition</div>
+        <h2 class="buy-headline">Your Next<br /><span>Favourite Pair.</span></h2>
+        <p class="buy-sub">Only 500 pairs worldwide. Hand-assembled. Numbered. Yours.</p>
+        <div class="buy-price-row">
+          <div class="buy-price">$249</div>
+          <div class="buy-badge">Limited Run</div>
+        </div>
+        <div class="buy-actions">
+          <a href="#" class="btn btn-primary btn-large" id="buy-now-btn">Reserve Now</a>
+          <a href="#" class="btn btn-outline btn-large" id="buy-learn-btn">View Details</a>
+        </div>
+      </div>
+      <div class="buy-sizes reveal-block">
+        <div class="sizes-label">Select Size</div>
+        <div class="sizes-grid" id="sizes-grid">
+          <button class="size-btn" id="size-39">US 6</button>
+          <button class="size-btn" id="size-40">US 7</button>
+          <button class="size-btn active" id="size-41">US 8</button>
+          <button class="size-btn" id="size-42">US 9</button>
+          <button class="size-btn" id="size-43">US 10</button>
+          <button class="size-btn" id="size-44">US 11</button>
+          <button class="size-btn" id="size-45">US 12</button>
+          <button class="size-btn sold" id="size-46">US 13</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ──────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">AIRO</div>
+      <div class="footer-links">
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Contact</a>
+        <a href="#">Instagram</a>
+      </div>
+      <div class="footer-copy">© 2026 AIRO. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
